@@ -386,3 +386,19 @@ a {
         margin: 10px 0;
     }
 }
+
+.blog-post-top {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 40px;
+    color: var(--text-muted);
+}
+
+.blog-post-top a {
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.blog-post-top a:hover {
+    color: var(--link-hover);
+}

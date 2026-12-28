@@ -19,11 +19,15 @@
     <meta property="og:url" content="https://khayrul.com/">
     <meta property="og:title" content="Ashsmith Khayrul">
     <meta property="og:description" content="Computer Science and Business Administration student at Northeastern University. Founder of Uniplex Host, working on backend systems and infrastructure.">
+    <meta property="og:image" content="https://khayrul.com/cdn/preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Ashsmith Khayrul">
     <meta property="profile:first_name" content="Ashsmith">
     <meta property="profile:last_name" content="Khayrul">
 
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://khayrul.com/">
     <meta name="twitter:title" content="Ashsmith Khayrul">
     <meta name="twitter:description" content="Computer Science and Business Administration student at Northeastern University. Founder of Uniplex Host, working on backend systems and infrastructure.">
@@ -92,7 +96,7 @@
             <div class="hero-content">
                 <p class="eyebrow">Hi, I'm</p>
                 <h1 class="hero-name">Ashsmith<br><span class="accent-text">Khayrul</span></h1>
-                <p class="hero-bio">I am a Computer Science and Business Administration student at Northeastern University, where I also work as a Teaching Assistant. I founded and run Uniplex Host, a hosting company focused on backend systems and infrastructure.</p>
+                <p class="hero-bio">I am a Computer Science and Business Administration student at Northeastern University. I founded and run <a href="https://uniplexhost.com" target="_blank" rel="noopener noreferrer">Uniplex Host</a>, a hosting company focused on backend systems and infrastructure.</p>
                 <div class="hero-actions">
                     <a href="cdn/resume.pdf" data-umami-event="resume-click" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                         <span>Resume</span> <i class="fa-solid fa-arrow-up-right-from-square"></i>
@@ -109,17 +113,12 @@
                 </div>
             </div>
             <div class="hero-visual">
-                <div class="hero-graphic" aria-hidden="true">
-                    <div class="plane plane-1"></div>
-                    <div class="plane plane-2"></div>
-                    <div class="plane plane-3"></div>
-                    <div class="glow-dot"></div>
+                <svg class="hero-dots" id="hero-dots" viewBox="0 0 360 258" aria-hidden="true"></svg>
+                <div class="hero-labels">
+                    <button type="button" data-umami-event="skill: Software">Software</button>
+                    <button type="button" data-umami-event="skill: Security">Security</button>
+                    <button type="button" data-umami-event="skill: Infrastructure">Infrastructure</button>
                 </div>
-                <ul class="hero-labels" aria-hidden="true">
-                    <li>Software</li>
-                    <li>Security</li>
-                    <li>Infrastructure</li>
-                </ul>
             </div>
         </section>
 
@@ -128,66 +127,12 @@
             <h2 class="section-title">Experience</h2>
             <ol class="timeline">
                 <li class="timeline-item">
-                    <div class="timeline-icon"><img src="cdn/logos/neu-badge.png" alt="Northeastern University" width="40" height="40" loading="lazy"></div>
-                    <div class="timeline-body">
-                        <div class="timeline-head">
-                            <div>
-                                <h3>Bloomberg Lab Manager</h3>
-                                <p class="timeline-meta">Northeastern University</p>
-                            </div>
-                            <span class="timeline-date">Sep 2026 - Present</span>
-                        </div>
-                        <p class="timeline-desc">Manage the D'Amore-McKim Bloomberg Business Lab's Bloomberg Terminal stations. Handle daily operations, coordinate with university IT on workstation issues, and assist 50+ students weekly with Bloomberg Terminal and financial data workflows.</p>
-                        <div class="tag-row">
-                            <span class="tag">Bloomberg Terminal</span>
-                            <span class="tag">Infrastructure</span>
-                            <span class="tag">Windows</span>
-                        </div>
-                    </div>
-                </li>
-                <li class="timeline-item">
-                    <div class="timeline-icon"><img src="cdn/logos/nuec.png" alt="NU Entrepreneurs Club" width="40" height="40" loading="lazy"></div>
-                    <div class="timeline-body">
-                        <div class="timeline-head">
-                            <div>
-                                <h3>Director of Software</h3>
-                                <p class="timeline-meta">NU Entrepreneurs Club</p>
-                            </div>
-                            <span class="timeline-date">Jul 2026 - Present</span>
-                        </div>
-                        <p class="timeline-desc">Building AI-driven automation, backend tools, and internal integrations that support the club's programs.</p>
-                        <div class="tag-row">
-                            <span class="tag">Backend</span>
-                            <span class="tag">Automation</span>
-                            <span class="tag">APIs</span>
-                        </div>
-                    </div>
-                </li>
-                <li class="timeline-item">
-                    <div class="timeline-icon"><img src="cdn/logos/neu-badge.png" alt="Northeastern University" width="40" height="40" loading="lazy"></div>
-                    <div class="timeline-body">
-                        <div class="timeline-head">
-                            <div>
-                                <h3>Undergraduate Teaching Assistant</h3>
-                                <p class="timeline-meta">Northeastern University</p>
-                            </div>
-                            <span class="timeline-date">May 2026 - Present</span>
-                        </div>
-                        <p class="timeline-desc">Teaching Assistant for Northeastern's Database Design and Introduction to Program Design courses, supporting 600+ students combined with SQL, schema design, and debugging through office hours, labs, and grading.</p>
-                        <div class="tag-row">
-                            <span class="tag">SQL</span>
-                            <span class="tag">MySQL</span>
-                            <span class="tag">Python</span>
-                        </div>
-                    </div>
-                </li>
-                <li class="timeline-item">
                     <div class="timeline-icon"><img src="cdn/logos/uniplex.png" alt="Uniplex Host" width="40" height="40" loading="lazy"></div>
                     <div class="timeline-body">
                         <div class="timeline-head">
                             <div>
                                 <h3>Founder &amp; Systems Engineer</h3>
-                                <p class="timeline-meta">Uniplex Host</p>
+                                <p class="timeline-meta"><a href="https://uniplexhost.com" target="_blank" rel="noopener noreferrer">Uniplex Host</a></p>
                             </div>
                             <span class="timeline-date">Apr 2024 - Present</span>
                         </div>
@@ -204,16 +149,70 @@
                     <div class="timeline-body">
                         <div class="timeline-head">
                             <div>
+                                <h3>Bloomberg Lab Manager</h3>
+                                <p class="timeline-meta">Northeastern University</p>
+                            </div>
+                            <span class="timeline-date">Sep 2026 - Dec 2026</span>
+                        </div>
+                        <p class="timeline-desc">Managed the D'Amore-McKim Bloomberg Business Lab's Bloomberg Terminal stations. Handled daily operations, coordinated with university IT on workstation issues, and assisted 50+ students weekly with Bloomberg Terminal and financial data workflows.</p>
+                        <div class="tag-row">
+                            <span class="tag">Bloomberg Terminal</span>
+                            <span class="tag">Infrastructure</span>
+                            <span class="tag">Windows</span>
+                        </div>
+                    </div>
+                </li>
+                <li class="timeline-item">
+                    <div class="timeline-icon"><img src="cdn/logos/neu-badge.png" alt="Northeastern University" width="40" height="40" loading="lazy"></div>
+                    <div class="timeline-body">
+                        <div class="timeline-head">
+                            <div>
+                                <h3>Undergraduate Teaching Assistant</h3>
+                                <p class="timeline-meta">Northeastern University</p>
+                            </div>
+                            <span class="timeline-date">May 2026 - Dec 2026</span>
+                        </div>
+                        <p class="timeline-desc">Teaching Assistant for Northeastern's Database Design and Introduction to Program Design courses, supporting 600+ students combined with SQL, schema design, and debugging through office hours, labs, and grading.</p>
+                        <div class="tag-row">
+                            <span class="tag">SQL</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">Python</span>
+                        </div>
+                    </div>
+                </li>
+                <li class="timeline-item">
+                    <div class="timeline-icon"><img src="cdn/logos/neu-badge.png" alt="Northeastern University" width="40" height="40" loading="lazy"></div>
+                    <div class="timeline-body">
+                        <div class="timeline-head">
+                            <div>
                                 <h3>Undergraduate Research Assistant</h3>
                                 <p class="timeline-meta">Northeastern University</p>
                             </div>
                             <span class="timeline-date">Jan 2026 - Apr 2026</span>
                         </div>
-                        <p class="timeline-desc">Supported a City of Oakland/Northeastern University partnership evaluating responsible AI adoption in local government, focused on Microsoft Copilot's use in community support services. Analyzed 1,000+ data points from IRB-approved surveys and usage logs.</p>
+                        <p class="timeline-desc">Supported a City of Oakland/Northeastern University partnership evaluating responsible AI adoption in local government, focused on Microsoft Copilot's use in community support services. Analyzed 1,000+ data points from IRB-approved surveys and usage logs. Worked with <a href="https://rasikabh.github.io" target="_blank" rel="noopener noreferrer">Professor Rasika Bhalerao</a> and <a href="https://sites.google.com/view/jessica-staddon" target="_blank" rel="noopener noreferrer">Professor Jessica Staddon</a>.</p>
                         <div class="tag-row">
                             <span class="tag">Microsoft Copilot</span>
                             <span class="tag">Prompt Engineering</span>
                             <span class="tag">Public Sector</span>
+                        </div>
+                    </div>
+                </li>
+                <li class="timeline-item">
+                    <div class="timeline-icon"><img src="cdn/logos/nuec.png" alt="NU Entrepreneurs Club" width="40" height="40" loading="lazy"></div>
+                    <div class="timeline-body">
+                        <div class="timeline-head">
+                            <div>
+                                <h3>Director of Software</h3>
+                                <p class="timeline-meta">NU Entrepreneurs Club</p>
+                            </div>
+                            <span class="timeline-date">Jul 2026 - Dec 2026</span>
+                        </div>
+                        <p class="timeline-desc">Built AI-driven automation, backend tools, and internal integrations that supported the club's programs.</p>
+                        <div class="tag-row">
+                            <span class="tag">Backend</span>
+                            <span class="tag">Automation</span>
+                            <span class="tag">APIs</span>
                         </div>
                     </div>
                 </li>
@@ -226,9 +225,14 @@
                 <h2 class="section-title">Updates</h2>
                 <ul class="updates-timeline">
                     <li>
+                        <span class="update-date">DEC 2026</span>
+                        <h3>Wrapped up three roles</h3>
+                        <p>Finished my time as a Teaching Assistant for CS 2000, Bloomberg Lab Manager, and Director of Software for the NU Entrepreneurs Club at the end of the fall semester.</p>
+                    </li>
+                    <li>
                         <span class="update-date">NOV 2026</span>
                         <h3>Placed at two hackathons</h3>
-                        <p>Took 2nd place in the Signal-to-Dose track at HACK1984 with <a href="https://vitra.khayrul.com" target="_blank" rel="noopener noreferrer">Vitra</a>, an offline AI platform for drug launch intelligence, and won the SpaceXSI track at WHACK 2026 with <a href="https://github.com/lavishsphere/MORROW" target="_blank" rel="noopener noreferrer">MORROW</a>.</p>
+                        <p>Took 2nd place in the Signal-to-Dose track at <a href="https://www.linkedin.com/posts/ashsmithk_hack1984-hackathon-ai-activity-7525332082550546432-96_V" target="_blank" rel="noopener noreferrer">HACK1984</a> with <a href="https://vitra.khayrul.com" target="_blank" rel="noopener noreferrer">Vitra</a>, an offline AI platform for drug launch intelligence, and won the MLH A-Team with SpaceXSI prize at <a href="https://www.linkedin.com/posts/ashsmithk_whack2026-wishuponawhale-hackathon-activity-7531399975902052354-VFsQ" target="_blank" rel="noopener noreferrer">WHACK 2026</a> with <a href="https://github.com/lavishsphere/MORROW" target="_blank" rel="noopener noreferrer">MORROW</a>.</p>
                     </li>
                     <li>
                         <span class="update-date">OCT 2026</span>
@@ -237,13 +241,13 @@
                     </li>
                     <li>
                         <span class="update-date">SEP 2026</span>
-                        <h3>Moved to Boston</h3>
-                        <p>Relocated to Northeastern's Boston campus after my first year in Oakland, and started as a Teaching Assistant for CS 2000: Introduction to Program Design and Implementation.</p>
+                        <h3>Spent the fall in Boston</h3>
+                        <p>Studied at Northeastern's Boston campus for the fall semester after my first year in Oakland.</p>
                     </li>
                     <li>
-                        <span class="update-date">APR 2026</span>
-                        <h3>Research role concluded</h3>
-                        <p>My Research Assistant role at Khoury, working with <a href="https://rasikabh.github.io" target="_blank" rel="noopener noreferrer">Professor Rasika Bhalerao</a> and <a href="https://sites.google.com/view/jessica-staddon" target="_blank" rel="noopener noreferrer">Professor Jessica Staddon</a>, concluded at the end of the spring semester.</p>
+                        <span class="update-date">MAY 2026</span>
+                        <h3>Went to my first hackathon</h3>
+                        <p>Met a lot of new people at events around the Bay Area, including my first hackathon in Berkeley and the Google I/O Pre-World Cup Hackathon.</p>
                     </li>
                     <li>
                         <span class="update-date">MAR 2026</span>
@@ -272,7 +276,7 @@
                         <div class="project-icon" style="--badge-bg:#111827"><i class="fa-solid fa-robot"></i></div>
                         <div class="project-body">
                             <h3><a href="https://ashbot.xyz" target="_blank" rel="noopener noreferrer">AshBot</a></h3>
-                            <p>AshBot is a Discord bot with a Node.js backend serving 1,200+ servers and 250,000+ users. Indexed MySQL data layer with Redis caching, running on a sharded, containerized Docker setup.</p>
+                            <p>AshBot was a Discord bot with a Node.js backend that served 1,200+ servers and 250,000+ users. It had an indexed MySQL data layer with Redis caching and ran on a sharded, containerized Docker setup.</p>
                             <div class="tag-row">
                                 <span class="tag">Node.js</span>
                                 <span class="tag">MySQL</span>
@@ -285,7 +289,7 @@
                         <div class="project-icon" style="--badge-bg:#1d4ed8"><i class="fa-solid fa-city"></i></div>
                         <div class="project-body">
                             <h3><a href="https://github.com/lavishsphere/MORROW" target="_blank" rel="noopener noreferrer">MORROW</a></h3>
-                            <p>3D civic-accessibility app that won the SpaceXSI track at WHACK 2026. Rebuilds any US city from OpenStreetMap and Overture Maps data and flags pedestrian barriers such as stairs with no ramp, finding 174 in Wellesley alone.</p>
+                            <p>3D civic-accessibility app that won the MLH A-Team with SpaceXSI prize at WHACK 2026. Rebuilds any US city from OpenStreetMap and Overture Maps data and flags pedestrian barriers such as stairs with no ramp, finding 174 in Wellesley alone.</p>
                             <div class="tag-row">
                                 <span class="tag">TypeScript</span>
                                 <span class="tag">Three.js</span>
@@ -394,10 +398,11 @@
                     <a href="mailto:me@khayrul.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
                 </div>
             </div>
-            <p class="copyright">&copy; 2026 Ashsmith Khayrul. All rights reserved.</p>
+            <p class="copyright">&copy; 2027 Ashsmith Khayrul. All rights reserved.</p>
         </footer>
     </main>
 
     <script src="js/script.js"></script>
+    <script src="js/dots.js"></script>
 </body>
 </html>

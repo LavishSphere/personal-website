@@ -113,3 +113,7 @@ document.addEventListener('click', (e) => {
     const label = (el.getAttribute('aria-label') || el.textContent).trim().replace(/\s+/g, ' ');
     window.umami.track(`click: ${label}`.slice(0, 50));
 });
+
+document.querySelectorAll('.copyright').forEach((el) => {
+    el.textContent = el.textContent.replace(/\d{4}/, new Date().getFullYear());
+});

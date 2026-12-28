@@ -226,79 +226,60 @@ h1, h2, h3 {
 }
 
 .hero-visual {
-    position: relative;
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: center;
-    gap: 20px;
+    gap: 22px;
 }
 
-.hero-graphic {
-    position: relative;
+.hero-dots {
     width: 100%;
-    max-width: 300px;
-    height: 260px;
+    max-width: 350px;
 }
 
-.plane {
-    position: absolute;
-    border: 1px solid var(--border-strong);
-    background: linear-gradient(155deg, var(--accent-soft), transparent 70%);
-    border-radius: 18px;
-    animation: fade-plane 6s ease-in-out infinite;
+.hero-dots circle {
+    fill: var(--border-strong);
+    transform: scale(0.38);
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: transform 0.45s ease, fill 0.45s ease;
 }
 
-.plane-1 { top: 0; left: 50px; right: 0; bottom: 100px; animation-delay: 0s; }
-.plane-2 { top: 50px; left: 20px; right: 50px; bottom: 50px; animation-delay: 1.5s; }
-.plane-3 { top: 100px; left: 0; right: 100px; bottom: 0; animation-delay: 3s; }
-
-@keyframes fade-plane {
-    0%, 100% { opacity: 0.4; }
-    50% { opacity: 0.9; }
-}
-
-.glow-dot {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background: var(--accent);
-    box-shadow: 0 0 24px 6px var(--accent-soft), 0 0 10px 2px var(--accent);
-    transform: translate(-50%, -50%);
-    animation: pulse-dot 3.5s ease-in-out infinite;
-}
-
-@keyframes pulse-dot {
-    0%, 100% { transform: translate(-50%, -50%) scale(1); }
-    50% { transform: translate(-50%, -50%) scale(1.6); }
+.hero-dots .on {
+    fill: var(--accent);
+    transform: scale(1);
 }
 
 .hero-labels {
-    position: absolute;
-    right: 0;
-    bottom: 0;
-    list-style: none;
-    text-align: right;
-    font-size: 0.75em;
-    letter-spacing: 0.12em;
-    color: var(--text-muted);
-    font-weight: 600;
+    display: flex;
+    gap: 28px;
 }
 
-.hero-labels li {
-    padding: 3px 0;
-    border-top: 1px solid var(--border);
+.hero-labels button {
+    font: inherit;
+    font-size: 0.95em;
+    font-weight: 500;
+    color: var(--text-secondary);
+    background: none;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    padding: 4px 0;
+    cursor: pointer;
+    transition: color 0.2s ease, border-color 0.45s ease;
 }
 
-.hero-labels li:first-child {
-    border-top: none;
+.hero-labels button:hover {
+    color: var(--text-primary);
+}
+
+.hero-labels .active {
+    color: var(--text-primary);
+    border-bottom-color: var(--accent);
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .plane, .glow-dot {
-        animation: none;
+    .hero-dots circle {
+        transition: none;
     }
 }
 
@@ -717,13 +698,8 @@ html:has(.project-dialog[open]) {
         text-align: left;
     }
 
-    .hero-visual {
-        order: -1;
-    }
-
-    .hero-graphic {
-        height: 220px;
-        max-width: 260px;
+    .hero-dots {
+        max-width: 300px;
     }
 
     .split-section {
