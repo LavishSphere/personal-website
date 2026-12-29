@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Ashsmith Khayrul's Blog</title>
+        <link>https://khayrul.com/blog/</link>
+        <description>Thoughts on AI, technology, research, and programming from a Computer Science and Business Administration student at Northeastern University.</description>
+        <language>en-us</language>
+        <atom:link href="https://khayrul.com/feed.xml" rel="self" type="application/rss+xml"/>
+        <!-- Newest post first. Copy an <item> block for each new post. -->
+        <item>
+            <title>Running a Hosting Company in College</title>
+            <link>https://khayrul.com/blog/running-a-hosting-company/</link>
+            <guid>https://khayrul.com/blog/running-a-hosting-company/</guid>
+            <pubDate>Wed, 29 Apr 2026 12:00:00 GMT</pubDate>
+            <description>My experience building and running Uniplex Host as a college student.</description>
+        </item>
+        <item>
+            <title>My Pyret Experience</title>
+            <link>https://khayrul.com/blog/pyret-experience/</link>
+            <guid>https://khayrul.com/blog/pyret-experience/</guid>
+            <pubDate>Sun, 22 Feb 2026 12:00:00 GMT</pubDate>
+            <description>My experience with the new curriculum designed by Khoury.</description>
+        </item>
+    </channel>
+</rss>

@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1.1",
+    "title": "Ashsmith Khayrul's Blog",
+    "home_page_url": "https://khayrul.com/blog/",
+    "feed_url": "https://khayrul.com/feed.json",
+    "description": "Thoughts on AI, technology, research, and programming from a Computer Science and Business Administration student at Northeastern University.",
+    "language": "en-US",
+    "authors": [
+        { "name": "Ashsmith Khayrul", "url": "https://khayrul.com/" }
+    ],
+    "items": [
+        {
+            "id": "https://khayrul.com/blog/running-a-hosting-company/",
+            "url": "https://khayrul.com/blog/running-a-hosting-company/",
+            "title": "Running a Hosting Company in College",
+            "content_text": "My experience building and running Uniplex Host as a college student.",
+            "date_published": "2026-04-29T12:00:00Z"
+        },
+        {
+            "id": "https://khayrul.com/blog/pyret-experience/",
+            "url": "https://khayrul.com/blog/pyret-experience/",
+            "title": "My Pyret Experience",
+            "content_text": "My experience with the new curriculum designed by Khoury.",
+            "date_published": "2026-02-22T12:00:00Z"
+        }
+    ]
+}

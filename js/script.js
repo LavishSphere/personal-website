@@ -1,7 +1,12 @@
 // Smooth scrolling for internal links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
-        const target = document.querySelector(this.getAttribute('href'));
+        const id = this.getAttribute('href');
+        if (id === '#') {
+            e.preventDefault();
+            return;
+        }
+        const target = document.querySelector(id);
         if (target) {
             e.preventDefault();
             target.scrollIntoView({ behavior: 'smooth' });
@@ -96,3 +101,15 @@ if (trackedSections.length) {
 
     trackedSections.forEach(section => observer.observe(section));
 }
+
+document.addEventListener('click', (e) => {
+    const el = e.target.closest('a[href], #more-projects-btn');
+    if (!el || el.dataset.umamiEvent || !window.umami) return;
+
+    const isEmail = el.protocol === 'mailto:';
+    const isOutside = /^https?:$/.test(el.protocol) && el.host !== location.host;
+    if (!isEmail && !isOutside && el.id !== 'more-projects-btn') return;
+
+    const label = (el.getAttribute('aria-label') || el.textContent).trim().replace(/\s+/g, ' ');
+    window.umami.track(`click: ${label}`.slice(0, 50));
+});

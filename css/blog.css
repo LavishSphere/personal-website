@@ -57,13 +57,21 @@ a {
 }
 
 .blog-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
     margin-bottom: 50px;
+}
+
+.feed-links {
+    display: flex;
+    gap: 10px;
 }
 
 .blog-header h1 {
     font-size: 2.5em;
     font-weight: 700;
-    margin-bottom: 12px;
     color: var(--text-primary);
 }
 
